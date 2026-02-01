@@ -1,0 +1,17 @@
+{
+  "materials": [
+    {
+      "id": "seed1",
+      "type": "Glass - Bottles",
+      "quantity": 200,
+      "quality": "A",
+      "role": "generator",
+      "location": "Nairobi, Kenya",
+      "notes": "Clear glass, rinsed",
+      "events": [],
+      "updatedAt": "2026-01-30T00:00:00.000Z"
+    }
+  ],
+  "outbox": [],
+  "otps": []
+}
